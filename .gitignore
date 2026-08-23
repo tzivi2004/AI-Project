@@ -1,0 +1,13 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+
+# Environment
+.env
+
+# Node
+frontend/node_modules/
+
+# DB files
+*.db
